@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg-llm-cf-movielens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent-llm-cf-movielens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="grid-llm-cf-movielens" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-llm-cf-movielens" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-llm-cf-movielens)"/>
+  <rect width="800" height="450" fill="url(#grid-llm-cf-movielens)"/>
+  <rect width="800" height="450" fill="url(#glow-llm-cf-movielens)"/>
+  <g transform="translate(400, 205)" stroke="url(#accent-llm-cf-movielens)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-70" y="-45" width="55" height="75" rx="6" />
+           <rect x="15" y="-45" width="55" height="75" rx="6" />
+           <path d="M-15,-10 L15,-10 M-15,10 L15,10" />
+           <circle cx="0" cy="0" r="4" fill="#fbbf24" stroke="none" />
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg-deepfake" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent-deepfake" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <pattern id="grid-deepfake" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-deepfake" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-deepfake)"/>
+  <rect width="800" height="450" fill="url(#grid-deepfake)"/>
+  <rect width="800" height="450" fill="url(#glow-deepfake)"/>
+  <g transform="translate(400, 205)" stroke="url(#accent-deepfake)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-90,10 L-65,10 L-50,-40 L-25,55 L0,-55 L25,45 L50,-25 L65,10 L90,10" />
+           <path d="M-90,-10 L-65,-10 L-50,20 L-25,-35 L0,35 L25,-25 L50,15 L65,-10 L90,-10" opacity="0.35" />
+           <circle cx="0" cy="0" r="80" stroke-dasharray="4 8" opacity="0.4" />
+  </g>
+</svg>

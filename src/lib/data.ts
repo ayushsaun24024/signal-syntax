@@ -1,43 +1,56 @@
-export const cvContentForBio = `Professional Summary: Engineer & Applied Researcher with 2+ years turning data into production value through cloud-native ETL pipelines, big-data speech processing and robust data-modeling. Shipped 40+ zero-downtime releases at Samsung—launching a green-field portal in < 6 months and sustaining 99.8% uptime—before halving audio-deepfake error to EER 6.3% on 575 h of speech at IIIT-Delhi with reproducible PyTorch MLOps that ran experiments 3× faster. Owns the full lifecycle—data ingestion, feature engineering, model training, CI/CD, and observability—using Python, SQL, AWS, Docker, and Git to deliver measurable, production-ready impact.
-Skills: Python, SQL, C++, Java, JavaScript, TypeScript, PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, ETL Pipelines, Data Modeling, Hadoop, SpeechBrain, torchaudio, OpenCV, librosa, Pandas, NumPy, Matplotlib, CUDA, AWS (S3, EC2, IAM, CloudFront, CloudWatch), Docker, Jenkins, Git/GitHub, Linux, RESTful APIs, CI/CD, Jira, Confluence, React, Angular, Material-UI, Java Spring Boot, Swagger/OpenAPI, Jest, JUnit, Full-Stack Development.
-Projects: Audio Deepfake Detection (Evaluated SOTA anti-spoofing models, Adapted SSL encoders with CNN heads, halving spoof EER to 6.3%), Automatic Speaker Verification System (Built end-to-end biometric speaker-verification pipeline, trimming tandem EER to 30%), Classic ML-Based Vocoder (Engineered a Mel-spectrogram to waveform vocoder with MOS 4.1), Single-Object Tracking System (Delivered a real-time tracker with camera-motion compensation sustaining 30 FPS).`;
+export const cvContentForBio = `Professional Summary: Research Engineer with 3 years of experience spanning software engineering and applied AI, with experience at Samsung R&D Institute India and Staqu Technologies. Experienced in building and scaling enterprise software systems and developing AI-powered products, including production-grade solutions across Speech and NLP. Currently focused on translating AI research and experimentation into practical applications, with experience in developing, evaluating, and deploying machine learning systems for real-world use cases.
+Skills: Machine Learning, Deep Learning, Self-Supervised Learning, Speech Processing, Audio Anti-Spoofing, Speaker Verification/Identification, Speaker Diarization, NLP, Information Retrieval, Recommender Systems, Multimodal Retrieval, Time-Series Forecasting, Bayesian Optimization, RAG, Transformers, AASIST, ECAPA-TDNN, WavLM, HuBERT, Wav2Vec2, TitaNet, HiFi-GAN, YOLO, SigLIP, CLIP, LSTM, GRU, Temporal Fusion Transformer, Graph Neural Networks, OpenSearch, Elasticsearch, Milvus, FAISS, Dense/Sparse Retrieval, Semantic Search, Reranking, Hybrid Search, PyTorch, Hugging Face Transformers, SpeechBrain, torchaudio, scikit-learn, LangChain, LangGraph, Weights & Biases, Docker, Git, AWS, MLOps, Jenkins, GitHub Actions, Python, C++, SQL, JavaScript/TypeScript, React, Spring Boot.
+Experience: Research Engineer at StaQu Technologies building production speech AI, voice forensics, and multimodal analytics systems — audio deepfake detection (4.0% EER), multilingual ASR, speaker diarization, speaker verification for government systems, RAG over 1M+ documents, LangGraph agentic chatbots, and automated call QA. Post-Graduate Researcher at Infosys Centre for AI, IIIT-Delhi researching speaker verification and audio deepfake detection using self-supervised speech representations. Software Engineer at Samsung R&D Institute India building AI-powered recommendation systems, chatbots, and enterprise web applications at consumer-electronics scale.`;
 
 export const skills = {
-  'Programming Languages & Scripting': ['Python', 'SQL', 'C++', 'Java', 'JavaScript', 'TypeScript'],
-  'AI, Machine Learning & Data Science': ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face Transformers', 'ETL Pipelines', 'Data Modeling', 'Hadoop', 'SpeechBrain', 'torchaudio', 'OpenCV', 'librosa', 'Pandas', 'NumPy', 'Matplotlib', 'CUDA'],
-  'Cloud & DevOps': ['AWS', 'Docker', 'Jenkins', 'Git/GitHub', 'Linux', 'RESTful APIs', 'CI/CD', 'Jira', 'Confluence'],
-  'Web & Software Development': ['React.js', 'Angular.js', 'Material-UI', 'Java Spring Boot', 'Swagger/OpenAPI', 'Jest', 'JUnit', 'Full-Stack Development'],
-  'Professional Skills': ['Research & Development', 'Agile/Scrum', 'Technical Documentation', 'Problem-Solving', 'Project Management', 'Cross-Functional Collaboration', 'Release Coordination', 'Presentation Skills'],
+  'Research Areas': ['Machine Learning', 'Deep Learning', 'Self-Supervised Learning', 'Speech Processing', 'Audio Anti-Spoofing', 'Speaker Verification/Identification', 'Speaker Diarization', 'Natural Language Processing (NLP)', 'Information Retrieval', 'Recommender Systems', 'Multimodal Retrieval', 'Time-Series Forecasting', 'Bayesian Optimization', 'Retrieval-Augmented Generation (RAG)'],
+  'Model Architectures': ['Transformers', 'AASIST', 'ECAPA-TDNN', 'WavLM', 'HuBERT', 'Wav2Vec2', 'TitaNet', 'HiFi-GAN', 'YOLO', 'SigLIP', 'CLIP', 'LSTM', 'GRU', 'Temporal Fusion Transformer', 'Graph Neural Networks (GraphSAGE, GAT)'],
+  'Search & Retrieval': ['OpenSearch', 'Elasticsearch', 'Milvus', 'FAISS', 'Dense Retrieval', 'Sparse Retrieval', 'Semantic Search', 'Entity Extraction', 'Reranking', 'Hybrid Search', 'HNSW', 'IVF-FLAT', 'BM25', 'N-Gram'],
+  'Frameworks & Tools': ['PyTorch', 'Hugging Face Transformers', 'SpeechBrain', 'torchaudio', 'scikit-learn', 'LangChain', 'LangGraph', 'Weights & Biases', 'Docker', 'Git', 'AWS (EC2, S3, CloudWatch, CloudFront)', 'MLOps', 'Jenkins', 'GitHub Actions'],
+  'Programming Languages': ['Python', 'C++', 'SQL', 'JavaScript/TypeScript'],
 };
 
 export const timeline = [
   {
     type: 'work',
-    title: 'Post-Graduate Researcher',
-    company: 'Infosys Centre for Artificial Intelligence, IIIT-Delhi',
-    date: 'Jan 2025 - Present',
-    description: 'Designed and implemented modular pipelines for speaker verification and anti-spoofing, significantly improving performance and efficiency. Fine-tuned SOTA models and applied advanced data augmentation techniques, achieving a 50% reduction in error rates.',
+    title: 'Research Engineer',
+    company: 'StaQu Technologies — Speech, Audio & Applied AI, Gurugram',
+    date: 'May 2026 - Present',
+    description: [
+      'Built an audio deepfake detection system by fine-tuning a WavLM encoder with a custom classification head, achieving 4.0% EER across physical access attacks, voice mimicry, and AI-generated deepfakes.',
+      'Engineered a multilingual speech transcription pipeline by fine-tuning Qwen3-ASR and Nemotron 3 ASR, with VAD integration for low-latency transcription.',
+      'Developed an end-to-end speaker diarization pipeline (pyannote + ECAPA-TDNN + AHC), achieving 15% DER on client meetings and 11%/8%/16% DER on AMI, VoxConverse, and CALLHOME at 0.04 RTF.',
+      'Fine-tuned speaker identification/verification models for the PAIS (Punjab Artificial Intelligence System), improving accuracy from 85% to 93% on normal/noisy calls and 45% to 70% on heavily distorted 8kHz audio.',
+      'Developed a multilingual RAG pipeline for CrimeGPT (YAKSH) over 1M+ documents using hybrid dense-sparse retrieval with OpenSearch and Milvus, achieving 88% Recall@25 and 92.9% Recall@100.',
+      'Built a LangGraph-based agentic chatbot for surveillance analytics, shipped as Jarvis by StaQu Technologies, completing end-to-end queries in under 50 seconds.',
+      'Built an automated Call Quality Assurance system using Nemotron ASR for transcription and GPT-OSS-20B as an LLM judge, running at 0.001 RTF.',
+    ],
   },
   {
-    type: 'education',
-    title: 'M.Tech Computer Science',
-    company: 'IIIT-Delhi',
-    date: 'Aug 2024 - Present',
-    description: 'Specializing in advanced computer science topics with a focus on artificial intelligence and machine learning.',
+    type: 'work',
+    title: 'Post-Graduate Researcher',
+    company: 'Infosys Centre for AI, IIIT-Delhi — Speech Representation Learning, Delhi',
+    date: 'Jan 2025 - Apr 2026',
+    description: [
+      'Conducted research on speaker verification and audio deepfake detection, focusing on self-supervised speech representations and robust speaker/spoof classification.',
+      'Evaluated pretrained speech encoders (HuBERT, Wav2Vec2, WavLM) and adapted them for downstream speaker verification and audio anti-spoofing tasks.',
+      'Designed a modular end-to-end ML pipeline covering data processing, training, evaluation, and inference across 500+ hours of speech, integrating SSL encoders with AASIST and ECAPA-TDNN, achieving 4.8% spoof EER and reducing pipeline development time by 3x.',
+      'Enhanced model robustness through RawBoost, MUSAN, and RIR-based augmentations, reducing tandem EER by 27%.',
+    ],
   },
   {
     type: 'work',
     title: 'Software Engineer',
-    company: 'Samsung R&D Institute India - Delhi',
+    company: 'Samsung R&D Institute India — Backend, Cloud & GenAI Engineering, Delhi',
     date: 'Jun 2022 - Jul 2024',
-    description: 'Architected and maintained internal portals, shipping 40+ releases with 99.8% uptime. Engineered responsive UIs with React.js, developed secure Spring Boot micro-services, and optimized databases, reducing latency by 40%.',
-  },
-  {
-    type: 'education',
-    title: 'B.Tech Electrical Engineering',
-    company: 'Delhi Technological University',
-    date: 'Aug 2018 - Jun 2022',
-    description: 'Gained a strong foundation in engineering principles, with projects in software and hardware.',
+    description: [
+      'Engineered an AI-powered application recommendation system for Samsung Smart TVs, personalizing the Out-of-Box Experience using CDN trend data and user preferences.',
+      'Implemented an expert-system chatbot for customer care, automating query classification and resolution routing.',
+      'Optimized backend AI models for production serving, reducing GPU memory consumption and inference latency.',
+      'Architected and maintained four internal enterprise web applications serving 100+ power users each, including leading the end-to-end development of a greenfield enterprise portal (React, Material-UI, Spring Boot, Oracle SQL, AWS EC2/S3/CloudFront) within six months.',
+      'Streamlined build and deployment workflows with Jenkins and GitHub Actions, supporting 40+ production releases annually with 99.8% uptime and zero on-call incidents.',
+      'Optimized performance via SQL tuning, caching, and React refactoring — cutting API latency by 40% and page load times by 35%, increasing engagement by 25%.',
+    ],
   },
 ];
 
@@ -46,11 +59,12 @@ export type Project = {
   description: string;
   technologies: string[];
   link?: string;
-  image: string;
-  aiHint: string;
-  details: {
-    flowchart: string;
-    pseudocode: string;
+  image?: string;
+  aiHint?: string;
+  featured?: boolean;
+  details?: {
+    flowchart?: string;
+    pseudocode?: string;
     insights: string;
   };
 };
@@ -61,8 +75,9 @@ export const projects: Project[] = [
     description: 'Evaluated and adapted SOTA anti-spoofing models and SSL encoders on 575h of speech, halving spoof EER to 6.3%. Optimized training using Bayesian search and integrated leading ML frameworks.',
     technologies: ['Python', 'PyTorch', 'SpeechBrain', 'HuggingFace Transformers', 'WavLM', 'ECAPA-TDNN', 'RawNet2', 'CUDA'],
     // link: 'https://github.com/ayushsaun24024',
-    image: '/data/deepfake.png',
+    image: '/data/covers/deepfake.svg',
     aiHint: 'audio waveform',
+    featured: true,
     details: {
       flowchart: `graph TD
     A[Start: Audio Spoof Detection System] --> B{Initialize Global Config}
@@ -622,8 +637,9 @@ END Audio_Spoof_Detection_System`,
     description: 'Built an end-to-end biometric speaker-verification pipeline using deep speaker embeddings and ensemble score fusion. Trained on 350h of multilingual speech, trimming tandem EER to 30%.',
     technologies: ['Python', 'PyTorch', 'SpeechBrain', 'HuggingFace Transformers', 'Docker', 'Linux'],
     // link: 'https://github.com/ayushsaun24024',
-    image: '/data/automaticSpeakerVerification.png',
+    image: '/data/covers/automatic-speaker-verification.svg',
     aiHint: 'voice recognition',
+    featured: true,
     details: {
         flowchart: `graph TD
     A[Start: Audio Spoof Detection + ASV System] --> B{Initialize Global Config}
@@ -1211,8 +1227,9 @@ END Audio_Spoof_Detection_And_Speaker_Verification_System`,
     description: 'Engineered a Mel-spectrogram-to-waveform vocoder using STFT and Griffin-Lim, delivering studio-grade audio with a Mean Opinion Score (MOS) of 4.1. Streamlined TensorFlow inference for 30% lower latency.',
     technologies: ['Python', 'TensorFlow', 'Librosa', 'STFT', 'Griffin-Lim', 'Docker'],
     link: 'https://github.com/ayushsaun24024/vocoder',
-    image: '/data/vocoder.png',
+    image: '/data/covers/vocoder.svg',
     aiHint: 'sound engineering',
+    featured: true,
     details: {
         flowchart: `flowchart TD
     A[Start: Main Execution] --> B[Initialize AudioProcessingPipeline]
@@ -1382,8 +1399,9 @@ MAIN EXECUTION:
     description: 'Delivered a real-time 30 FPS tracker with camera-motion compensation. Integrated hybrid descriptors and ensemble regressors to achieve 85% IoU and 20% lower MAE.',
     technologies: ['Python', 'OpenCV', 'HOG', 'SIFT', 'Random Forest', 'Linear Regression'],
     link: 'https://github.com/ayushsaun24024/Single-Object-Tracking',
-    image: '/data/singleObjectTracking.png',
+    image: '/data/covers/single-object-tracking.svg',
     aiHint: 'object tracking',
+    featured: true,
     details: {
         flowchart: `graph TD
     A[Start: Initialize Pipeline] --> B[Load Directory Paths]
@@ -1718,5 +1736,95 @@ MAIN FUNCTION:
     - Handle exceptions`,
         insights: 'A hybrid approach combining multiple feature descriptors (HOG for shape, SIFT for texture) provided a more robust tracking performance across varied lighting and object orientations than any single descriptor.'
       }
+  },
+  {
+    title: 'ASVspoof 2024 Countermeasures',
+    description: 'Submission for the ASVspoof 2024 Challenge (Logical Access track): deep-learning-based countermeasures for detecting spoofed speech, trained and evaluated on the official ASVspoof 2024 dataset.',
+    technologies: ['Python', 'PyTorch', 'Speech Anti-Spoofing', 'ASVspoof'],
+    link: 'https://github.com/ayushsaun24024/anti_spoofing',
+    image: '/data/covers/asvspoof.svg',
+    details: {
+      insights: 'Early anti-spoofing work that evaluated deep countermeasure architectures against the ASVspoof 2024 Logical Access protocol, laying the groundwork for later deepfake-detection research at IIIT-Delhi and StaQu.'
+    }
+  },
+  {
+    title: 'Srutilekhak',
+    description: 'A local, privacy-first audio transcription browser extension — transcribes speech entirely on-device with no audio ever leaving the browser.',
+    technologies: ['JavaScript', 'Browser Extension', 'On-Device ASR', 'Privacy'],
+    link: 'https://github.com/ayushsaun24024/srutilekhak',
+    image: '/data/covers/srutilekhak.svg',
+    details: {
+      insights: 'Built as a privacy-first alternative to cloud transcription tools, running speech-to-text fully client-side inside the browser.'
+    }
+  },
+  {
+    title: 'Nutrition OpenEnv',
+    description: 'A real-world OpenEnv reinforcement-learning environment where agents learn to balance calorie intake through sequential food choices. Runner-up at the Meta PyTorch OpenEnv Hackathon × Scaler School of Technology, competing among 31,000+ registered teams.',
+    technologies: ['Python', 'Reinforcement Learning', 'OpenEnv', 'PyTorch'],
+    link: 'https://github.com/ayushsaun24024/nutrition-openenv',
+    image: '/data/covers/nutrition-openenv.svg',
+    details: {
+      insights: "Designed a sequential decision-making environment that models real-world dietary trade-offs, used to benchmark RL agents under Meta's OpenEnv framework."
+    }
+  },
+  {
+    title: 'Streaming Language ID Distillation',
+    description: 'Streaming language identification for a voice bot, using knowledge distillation to produce a lightweight model suitable for low-latency, real-time inference.',
+    technologies: ['Python', 'PyTorch', 'Knowledge Distillation', 'Language Identification', 'Streaming Inference'],
+    link: 'https://github.com/ayushsaun24024/Streaming-LID-Distillation',
+    image: '/data/covers/streaming-lid.svg',
+    details: {
+      insights: 'Distilled a large language-ID model into a compact streaming variant, trading minimal accuracy for significantly lower latency in a production voice-bot setting.'
+    }
+  },
+  {
+    title: 'LLM-Augmented Collaborative Filtering',
+    description: 'LLM-augmented collaborative filtering using GPT-4.1 mini to predict movie and user ratings on MovieLens 100K, with cold-start handling and chain-of-thought reasoning.',
+    technologies: ['Python', 'LLMs', 'Recommender Systems', 'Collaborative Filtering', 'MovieLens'],
+    link: 'https://github.com/ayushsaun24024/llm-cf-movielens',
+    image: '/data/covers/llm-cf-movielens.svg',
+    details: {
+      insights: 'Combined classical collaborative filtering with LLM reasoning to address the cold-start problem, using chain-of-thought prompting to reason about user preferences from sparse signals.'
+    }
+  },
+  {
+    title: 'EventVision',
+    description: 'Context-aware image retrieval system that incorporates contextual and event-level signals to improve retrieval relevance beyond standard visual similarity.',
+    technologies: ['Python', 'Computer Vision', 'Image Retrieval', 'Multimodal'],
+    link: 'https://github.com/ayushsaun24024/EventVision',
+    image: '/data/covers/eventvision.svg',
+    details: {
+      insights: 'Investigated how context-aware signals, beyond raw visual embeddings, can improve retrieval relevance for real-world, event-driven image search.'
+    }
+  },
+  {
+    title: 'EQUIML — Multi-Company Stock Price Prediction',
+    description: 'Deep learning-based multi-company stock price prediction system, modeling temporal dependencies across multiple equities simultaneously.',
+    technologies: ['Python', 'Deep Learning', 'Time-Series Forecasting', 'LSTM'],
+    link: 'https://github.com/ayushsaun24024/EQUIML',
+    image: '/data/covers/equiml.svg',
+    details: {
+      insights: 'Explored shared representations across multiple equities to improve forecasting accuracy compared to training independent per-stock models.'
+    }
+  },
+  {
+    title: 'Bayesian Posterior-Guided Domain Shrinking',
+    description: 'REDS vs. BPG-DS: a Bayesian optimization framework comparing deterministic vs. probabilistic domain shrinking, with a modular implementation of Gaussian Process utilities and benchmarks on standard test functions.',
+    technologies: ['Python', 'Bayesian Optimization', 'Gaussian Processes'],
+    link: 'https://github.com/ayushsaun24024/Bayesian-Posterior-Guided-Domain-Shrinking',
+    image: '/data/covers/bayesian.svg',
+    details: {
+      insights: 'Compared deterministic and probabilistic strategies for shrinking the Bayesian optimization search domain, showing that posterior-guided shrinking improves sample efficiency on benchmark test functions.'
+    }
+  },
+  {
+    title: 'Video Action Transformer',
+    description: 'A DETR-inspired transformer model for detecting fight and collapse actions in video clips, with bounding-box localization.',
+    technologies: ['Python', 'PyTorch', 'Transformers', 'Action Recognition', 'Video Understanding'],
+    link: 'https://github.com/ayushsaun24024/video-action-transformer',
+    image: '/data/covers/video-action-transformer.svg',
+    details: {
+      insights: 'Adapted the DETR set-prediction formulation from object detection to spatio-temporal action localization, directly predicting action bounding boxes across video frames.'
+    }
   },
 ];

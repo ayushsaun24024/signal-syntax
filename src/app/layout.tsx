@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/toaster";
-import AnimatedBackground from "@/components/animated-background";
 import PwaInstaller from "@/components/pwa-installer";
+import LivingBackground from "@/components/living-background";
 
 export const metadata: Metadata = {
-  title: "Signals & Syntax | Ayush Saun",
-  description: "Personal portfolio of Ayush Saun, an Engineer & Applied Researcher.",
+  title: "Signal & Syntax | Ayush Saun",
+  description: "Portfolio of Ayush Saun, a Research Engineer specializing in Speech AI, NLP, and Applied Machine Learning.",
 };
 
 export default function RootLayout({
@@ -16,17 +16,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className="dark" suppressHydrationWarning>
       <head>
         <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#4B0082" />
+        <meta name="theme-color" content="#0b1120" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
       </head>
       <body className="font-body antialiased">
         <ThemeProvider>
-          <AnimatedBackground />
+          <LivingBackground />
+          <div className="fixed inset-0 -z-10 bg-grid" />
           <div className="relative z-10">
             {children}
           </div>

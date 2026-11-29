@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg-video-action-transformer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent-video-action-transformer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <pattern id="grid-video-action-transformer" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-video-action-transformer" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-video-action-transformer)"/>
+  <rect width="800" height="450" fill="url(#grid-video-action-transformer)"/>
+  <rect width="800" height="450" fill="url(#glow-video-action-transformer)"/>
+  <g transform="translate(400, 205)" stroke="url(#accent-video-action-transformer)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-85" y="-50" width="170" height="100" rx="8" />
+           <polygon points="-15,-20 -15,20 25,0" fill="#fb7185" stroke="none" />
+           <rect x="-70" y="-35" width="24" height="20" rx="3" opacity="0.6" />
+           <rect x="46" y="15" width="24" height="20" rx="3" opacity="0.6" />
+  </g>
+</svg>

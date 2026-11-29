@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg-eventvision" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent-eventvision" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <pattern id="grid-eventvision" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-eventvision" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-eventvision)"/>
+  <rect width="800" height="450" fill="url(#grid-eventvision)"/>
+  <rect width="800" height="450" fill="url(#glow-eventvision)"/>
+  <g transform="translate(400, 205)" stroke="url(#accent-eventvision)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-70" y="-50" width="140" height="100" rx="10" />
+           <circle cx="0" cy="0" r="25" />
+           <circle cx="0" cy="0" r="6" fill="#f472b6" stroke="none" />
+           <circle cx="-50" cy="-30" r="4" fill="#f472b6" stroke="none" />
+           <circle cx="50" cy="30" r="4" fill="#f472b6" stroke="none" />
+  </g>
+</svg>

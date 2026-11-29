@@ -15,13 +15,22 @@ const HeroSection = () => {
   };
 
   return (
-    <section id="home" className="relative h-[calc(100vh-4rem)] w-full">
-      <div className="container mx-auto flex h-full max-w-5xl flex-col items-center justify-center text-center">
-        <h1 className="font-headline text-5xl font-bold tracking-tight text-foreground sm:text-7xl lg:text-8xl">
+    <section id="home" className="relative min-h-[calc(100vh-4rem)] w-full flex items-center">
+      <div className="container mx-auto flex max-w-5xl flex-col items-center justify-center text-center py-20">
+        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-card/50 px-4 py-1.5 text-sm font-code text-muted-foreground">
+          <span className="relative flex h-2 w-2">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-accent"></span>
+          </span>
+          Research Engineer @ StaQu Technologies
+        </div>
+        <h1 className="font-headline text-5xl font-extrabold tracking-tight text-foreground sm:text-7xl lg:text-8xl">
           Ayush Saun
         </h1>
-        <p className="mt-6 text-lg tracking-tight text-muted-foreground sm:text-xl">
-          Engineer & Applied Researcher specializing in ETL, MLOps, and Full-Stack Development.
+        <p className="mt-6 max-w-2xl text-lg tracking-tight text-muted-foreground sm:text-xl">
+          Building <span className="text-gradient font-semibold">Speech AI</span>,{" "}
+          <span className="text-gradient font-semibold">NLP</span>, and applied ML systems —
+          from deepfake detection to agentic RAG pipelines.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row gap-4">
           <Button size="lg" asChild>

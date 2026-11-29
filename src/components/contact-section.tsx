@@ -84,7 +84,8 @@ const ContactSection = () => {
     <section id="contact" className="py-20 lg:py-32">
       <div className="container mx-auto grid max-w-6xl grid-cols-1 gap-12 md:grid-cols-2 items-center">
         <div>
-          <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <p className="font-code text-sm uppercase tracking-widest text-accent mb-3">05 / Contact</p>
+          <h2 className="font-headline text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
             Get In Touch
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
@@ -103,7 +104,7 @@ const ContactSection = () => {
             </Button>
           </div>
         </div>
-        <Card className="p-8">
+        <Card className="p-8 border-border bg-card/60 backdrop-blur">
           <Form {...form}>
             <form ref={formRef} onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
               <FormField
